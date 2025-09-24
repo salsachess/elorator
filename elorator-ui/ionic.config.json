@@ -1,0 +1,7 @@
+{
+  "name": "elorator-ui",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
